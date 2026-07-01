@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "portfolio-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "C:\\Users\\Laptop Core Tech\\OneDrive\\Desktop\\sumon-portfolio",
+      "port": 5173
+    }
+  ]
+}
